@@ -1,4 +1,4 @@
-Settings:
+`Settings:
 #Block commands from being used that aren't related to /duel ?
 #Adviced is to leave this true so people don't use /warp shop or other ways to attempt to enter disallowed places.
 #Those with permission: duel.command.override can still use commands.
@@ -169,4 +169,4 @@ changeActions:
   38:
     action: 'readyup'
   42:
-    action: 'cancel'
+    action: 'cancel'`
