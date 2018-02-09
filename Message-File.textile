@@ -1,0 +1,59 @@
+<pre><code>Messages:
+  prefix: '&7[&4Duel&7]'
+  console: 'Didn''t know consoles could duel?'
+#
+#responses related to duels
+  duelerror: '&4Syntax Error: &7/duel <player/accept/cancel>'
+  duel: '&4{0} &7challenged you to a duel. /duel accept {0}'
+  duelsent: '&7A duel request has been sent to &4{0}'
+  duelaccepterror: '&4Syntax error: &7/duel accept <player>'
+  duelaccept: '&7You accepted &4{0}''s&7 duel request'
+  duelaccepttarget: '&4{0} &7accepted your duel request'
+  duelcancel: '&4You cancelled the duel'
+  battleself: '&4You can''t battle yourself'
+  notonline: '&7Player &4{0} &7is not online'
+  opensetup: '&4Error: You are already in a setup. &7/duel setup'
+  notinitiated: '&7Player &4{0} &7never send you a battle request'
+  targetcancel: '&7Your opponent cancelled the battle'
+  targetoffline: '&4It appears your duelling partner has logged out'
+  targetalreadyother: '&7Player &4{0} &7already has a target'
+  targetalready: '&4You already have a target. Please use &7/duel setup&4 to finish or cancel.'
+  notarget: '&7Player &4{0} &7never started a duel request.'
+  waiting: '&7Currently awaiting opponents reaction. You can cancel using &4/duel cancel'
+  cancelerror: '&4You can''t cancel something that was never started'
+  inbattle: '&4You are already in an active battle.'
+  died: '&7You died and therefor lost the duel'
+  targetdied: '&7Your won the duel! Reason: &4Opponent died.'
+  noopponent: '&4That is not your target!'
+  noduel: '&7You are only allowed to damage players during duels'
+  notyourtarget: '&4That''s not your target'
+  notinbattle: '&7This command is only use-able during duels'
+#
+#
+#World related returns
+  disallowed: '&4Battle''s are not allowed in this world'
+  duelendworld: '&7The duel was cancelled due to disallowed world'
+#
+#WorldGuard Related returns
+  regiondeny: '&4You are not allowed to start a battle from this region'
+  regionenter: '&4Please refrain from entering banned regions during duels.'
+#
+#Gui related returns:
+  stakesetting: '&7Stake has been set to: &4{0}'
+  usegui: '&4Gui has been turned off. This command has no function'
+#
+#Chat during battle related returns.
+#I.e "i am stuck" or "i'm trapped"
+# **** Currently doesn't work **** #
+  stuck: '&7Are you stuck? Try &4/duel reset'
+#
+#other:
+#
+  nocommands: '&4All none /duel commands are not allowed.'
+#stakewarn is active when a duel contains a money bet.
+#Players must equal the bet to complete the acception.
+  stakewarn: '&4You will need to match this amount!'
+  stake: '&7Please write an amount to stake'
+  notenough: '&4You don''t have enough money'
+  nonumber: '&4Money comes in numbers...'
+  acceptshort: '&4Not enough money to accept this duel'</code></pre>
